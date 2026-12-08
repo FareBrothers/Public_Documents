@@ -1,6 +1,6 @@
 {
   "name": "Standard OBD-II PIDs",
-  "version": 4,
+  "version": 5,
   "pids": [
     { "id": "rpm", "name": "Engine RPM", "command": "010C", "responsePrefix": "410C", "unit": "rpm", "byteCount": 2, "scale": 0.25, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 8000 },
     { "id": "speed", "name": "Vehicle Speed", "command": "010D", "responsePrefix": "410D", "unit": "km/h", "byteCount": 1, "scale": 1, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 240 },
@@ -62,6 +62,11 @@
     { "id": "accelerator-position-e", "name": "Accelerator Pedal Position E", "command": "014A", "responsePrefix": "414A", "unit": "%", "byteCount": 1, "scale": 0.3921568627, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 100 },
     { "id": "accelerator-position-f", "name": "Accelerator Pedal Position F", "command": "014B", "responsePrefix": "414B", "unit": "%", "byteCount": 1, "scale": 0.3921568627, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 100 },
     { "id": "ethanol-fuel-percentage", "name": "Ethanol Fuel Percentage", "command": "0152", "responsePrefix": "4152", "unit": "%", "byteCount": 1, "scale": 0.3921568627, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 100 },
-    { "id": "fuel-rail-pressure-absolute", "name": "Fuel Rail Pressure Absolute", "command": "0159", "responsePrefix": "4159", "unit": "kPa", "byteCount": 2, "scale": 10, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 655350 }
+    { "id": "fuel-rail-pressure-absolute", "name": "Fuel Rail Pressure Absolute", "command": "0159", "responsePrefix": "4159", "unit": "kPa", "byteCount": 2, "scale": 10, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 655350 },
+    { "id": "odometer", "name": "Odometer", "command": "01A6", "responsePrefix": "41A6", "unit": "km", "byteCount": 4, "scale": 0.1, "offset": 0, "decimals": 1, "minimum": 0, "maximum": 429496729.5 },
+    { "id": "absolute-evap-vapor-pressure", "name": "Absolute EVAP Vapor Pressure", "command": "0153", "responsePrefix": "4153", "unit": "kPa", "byteCount": 2, "scale": 0.005, "offset": 0, "decimals": 3, "minimum": 0, "maximum": 327.675 },
+    { "id": "wide-range-evap-vapor-pressure", "name": "EVAP Vapor Pressure (Wide Range)", "command": "0154", "responsePrefix": "4154", "unit": "Pa", "byteCount": 2, "scale": 1, "offset": 0, "decimals": 0, "minimum": -32768, "maximum": 32767, "signed": true },
+    { "id": "engine-friction-torque", "name": "Engine Friction Torque", "command": "018E", "responsePrefix": "418E", "unit": "%", "byteCount": 1, "scale": 1, "offset": -125, "decimals": 0, "minimum": -125, "maximum": 130 },
+    { "id": "fuel-system-status-1", "name": "Fuel System 1 Status", "command": "0103", "responsePrefix": "4103", "unit": "", "byteCount": 1, "scale": 1, "offset": 0, "decimals": 0, "minimum": 0, "maximum": 16 }
   ]
 }

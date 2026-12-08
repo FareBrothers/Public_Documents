@@ -5,9 +5,9 @@
       "id": "standard-pids",
       "kind": "pids",
       "name": "PID Definitions",
-      "version": 4,
+      "version": 5,
       "summary": "Generic OBD-II live-data definitions",
-      "itemCount": 61,
+      "itemCount": 66,
       "downloadPath": "pids-standard.json"
     },
     {
